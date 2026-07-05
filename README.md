@@ -89,9 +89,6 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=chaudhary0101&color=7F77DD&style=flat)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=chaudhary0101&theme=tokyonight&hide_border=true)](https://github.com/chaudhary0101)
-
-
 ### 🤝 Let's Connect
 
 > I'm open to **C++ Developer**, **System Software Engineer**, **Linux/Embedded Engineer**, and **Backend Engineer** roles.
