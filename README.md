@@ -21,7 +21,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔧 C++ System Software Engineer with **1.5+ years** of experience in Linux/UNIX-based development
+- 🔧 C++ System Software Engineer with **2+ years** of experience in Linux/UNIX-based development
 - 🏭 Currently at **Scanno System Pvt. Ltd.** — building high-performance systems in Automotive Infotainment and Telecom domains
 - ⚙️ Skilled in **Multithreading, IPC, Socket Programming, STL, and OOP**
 - 📡 Domain experience: **Automotive (HVAC systems)** and **Telecom (GSM/UMTS/LTE)**
